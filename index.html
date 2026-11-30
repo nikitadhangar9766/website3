@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 80px;
+            background-color: #f4f4f9;
+            color: #222;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Hello, World!</h1>
+    <p> hellow welcome to my website.</p>
+    <button id="btn">Click Me</button>
+    <p id="output"></p>
+
+    <script>
+        document.getElementById("btn").addEventListener("click", () => {
+            document.getElementById("output").textContent = "Button clicked!";
+        });
+    </script>
+
+</body>
+
+</html>
